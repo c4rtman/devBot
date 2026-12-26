@@ -1,0 +1,9 @@
+Images in assets/ and several commands are taken or ported (TypeScript -> Python, modified) from
+Koex by KojiOdyssey / cadenkoj, https://github.com/cadenkoj/Koex, declared Apache-2.0 (see LICENSE).
+data/stw_items.json is converted from lib/resources/items.dart in fishstick-dart,
+Copyright 2022 Vanxh, BSD 3-Clause (see LICENSE-fishstick). devBot is not endorsed by that project.
+Fortnite artwork belongs to Epic Games. This project is not affiliated with Epic.
+Command behaviour, locker sets and images under assets/fishstick are ported from fishstick-dart,
+Copyright 2022 Vanxh, BSD 3-Clause (see LICENSE-fishstick). Some request bodies follow the fortnite-dart library by the same author.
+
+Additional image collections are under assets/sources with upstream names and available license files. SOURCES.json identifies the exact upstream trees reviewed. RiftCheckerBot cache filenames were normalized to lowercase. No license file was found in that repository. Confirm permissions before redistributing assets. Inclusion does not transfer rights in Fortnite artwork.
